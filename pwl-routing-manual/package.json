@@ -1,0 +1,29 @@
+{
+  "name": "pwl-routing-manual",
+  "version": "1.0.0",
+  "description": "Implementasi HTTP Routing Manual menggunakan Node.js + TypeScript tanpa framework",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kings-Bilbil/pwl-routing-manual.git"
+  },
+  "keywords": ["nodejs", "routing", "typescript", "http", "manual"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kings-Bilbil/pwl-routing-manual/issues"
+  },
+  "homepage": "https://github.com/Kings-Bilbil/pwl-routing-manual#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "dev": "ts-node --watch src/server.ts",
+    "build": "tsc",
+    "start:js": "node dist/server.js"
+  }
+}
